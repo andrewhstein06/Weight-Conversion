@@ -1,0 +1,25 @@
+G:\weight conversion\weight conversion\bin\Debug\weight conversion.exe.config
+G:\weight conversion\weight conversion\bin\Debug\weight conversion.exe
+G:\weight conversion\weight conversion\bin\Debug\weight conversion.pdb
+G:\weight conversion\weight conversion\bin\Debug\weight conversion.xml
+G:\weight conversion\weight conversion\obj\Debug\weight conversion.vbprojAssemblyReference.cache
+G:\weight conversion\weight conversion\obj\Debug\weight_conversion.Form1.resources
+G:\weight conversion\weight conversion\obj\Debug\weight_conversion.Resources.resources
+G:\weight conversion\weight conversion\obj\Debug\weight conversion.vbproj.GenerateResource.cache
+G:\weight conversion\weight conversion\obj\Debug\weight conversion.vbproj.CoreCompileInputs.cache
+G:\weight conversion\weight conversion\obj\Debug\weight conversion.exe
+G:\weight conversion\weight conversion\obj\Debug\weight conversion.xml
+G:\weight conversion\weight conversion\obj\Debug\weight conversion.pdb
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\bin\Debug\weight conversion.exe.config
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\bin\Debug\weight conversion.exe
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\bin\Debug\weight conversion.pdb
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\bin\Debug\weight conversion.xml
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\obj\Debug\weight conversion.vbproj.AssemblyReference.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\obj\Debug\weight conversion.vbproj.SuggestedBindingRedirects.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\obj\Debug\weight_conversion.Form1.resources
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\obj\Debug\weight_conversion.Resources.resources
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\obj\Debug\weight conversion.vbproj.GenerateResource.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\obj\Debug\weight conversion.vbproj.CoreCompileInputs.cache
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\obj\Debug\weight conversion.exe
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\obj\Debug\weight conversion.xml
+C:\Users\AndSte127\OneDrive - Berks Career & Technology Center\a_stein\weight conversion\weight conversion\obj\Debug\weight conversion.pdb
